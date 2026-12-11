@@ -1,0 +1,22 @@
+choice	options	chosen	why	paper_line
+E1 label column for the public rebuild	GPT-4 labels; human labels	GPT-4	the human column rates 100 of 19,264 tasks	TXT line 370 (Eloundou et al. automation metric, variant not named)
+E2 fold of O*NET codes into SOC 6-digit	pool tasks; mean of O*NET-code means; all tasks or typed tasks only; O*NET 24.3 or 26.3 task lists; importance or relevance weights	pool, all tasks (diagnostic only)	no variant reproduces the authors' file (at most 49 of 772 values equal to 0.01); the rebuild is a diagnostic and block E uses the authors' file	TXT line 379
+E3 occupation exposure used in block E	authors' file; our rebuild from public labels	authors' file (supp_exposure_by_occupation.csv)	the public labels differ from the ones the authors used; their file is published and processed	TXT line 76
+E4 years of OEWS weights	national 2021, 2022, 2024 and state sum 2023; state sum every year	national where on the disk, state sum for 2023	national 2023 is not on the disk; bls.gov refuses the script; the two options give 40.21 and 40.27	TXT line 381
+E5 occupations with an hourly wage only	ACS hours (as the page); 2080 hours	2080 hours	ACS not on the disk; five occupations a year	TXT line 380
+E6 OEWS residual codes (all other) not in the authors' file	leave out; count as zero exposure	leave out	the authors' file has 784 codes; 40.21 against 39.70	TXT line 381
+E7 Table 1 weights	wage income 2021-24; employment 2024; unweighted	wage income 2021-24 (diagnostic)	19 of 22 groups equal to one decimal, against 0 for the others	TXT line 381
+T1 adoption fit	logit of the share on technology dummies and log(1+years); the share in levels on the same; two-way dummies then a curve	logit(share/100) = a_tech + b log(1+years), OLS, the four at-work series	a saturating curve with a common time component in one closed-form step	TXT line 433
+T2 adoption intercept of the common curve	mean of the four technology intercepts; through the generative AI 2024 point	mean of the four intercepts, equal weights	the page combines the four other technologies; the AI point is not in the fit	TXT line 433
+T3 adoption rate normalisation	fitted share at year 35 = 1; raw share	A(s) = P(s)/P(35), A = 1 from year 35 on	adoption is relative to the tasks that can be profitably automated, extrapolated to 35 years	TXT lines 370 and 433
+T4 year zero of generative AI	2022 (ChatGPT)	2022	printed	TXT lines 427 to 432 (mass-market introduction list)
+T5 exposed share of GDP	our 40.21; printed 40	our 40.21 (block E)	computed by us; GDP share equal to the labor income share as the page assumes	TXT line 242
+T6 share of exposed tasks worth automating at the start	23 percent	23 percent in 2025	printed	TXT line 242
+T7 impacted share path	linear from 2025 to 2045 then flat; other end years	from 0.23 x E (2025) to 15 x E/40 (2045), linear, flat after; 2024 equal to 2025	around 15 percent over the next two decades, scaled by our E against the printed 40	TXT line 243
+T8 labor cost savings path	25 to 40 percent ending in 2035, 2045 or 2055	25 percent in 2025 to 40 percent in 2045, linear, flat after; 2024 equal to 2025	over the coming decades; the same two decades as the impacted share	TXT line 245
+T9 labor share of income from exposed tasks	0.535 or 0.536 (Acemoglu, exposure-adjusted); 0.576 (unadjusted)	0.535	the page follows Acemoglu (2024) and prints no value	TXT line 366; Acemoglu text (census row 1) lines 1257 and 2238
+T10 long-run TFP change	product of the printed terms	L(t) = I(t) x c(t) x s x A(t), percent	the page's two equations and the adoption term	TXT lines 362 to 369
+T11 lasting growth boost from sectoral shifts	0.04 pp from the text; none; scaled by adoption	0.04 pp x A(t) added to each year's contribution	the text prints a lasting 0.04 pp boost with no procedure; it builds up with the AI transition	TXT line 64 and line 310
+T12 first year counted	2025 (first projected year); every year of adoption	contributions from 2025; g(t) = L(t) - L(t-1) + boost	the projection counts gains from its first year; gains of 2023 and 2024 are in the data	TXT line 306 (0.01 pp in 2025, a year named, value not used)
+T13 cumulation	compound; sum	compound: product of (1 + g/100) minus 1	Compounded (Key Points)	TXT line 65
+T14 verdict	all three horizons; one horizon	all three horizons, each within 4 percent or rounding to the printed digits	to confirm with the project lead; a match at one horizon is not a match	TXT lines 61, 65, 351

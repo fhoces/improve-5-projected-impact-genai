@@ -1,0 +1,18 @@
+exposed share of labor income, authors' file, wage income 2021-2024 (mixed, residuals drop): ours 40.21 | printed 40 (TXT line 242) | rounds to 40
+diagnostic, rebuilt from public labels: baseline 49.51 (printed 40), Eloundou scores 40.47 (printed 38, TXT line 419), expanded 53.20 (printed 48)
+diagnostic, ratios to the baseline: Eloundou 0.818 (printed 38/40 = 0.950), expanded 1.075 (printed 48/40 = 1.200)
+consistency, employment-weighted mean of the authors' file, 2024: ours 36.13 | implied by Figure 1 shares x (70, 95, 100): 36.13
+Figure 1 diagnostic (public labels), share of 2024 employment, 0%: ours 29.71 | printed 29.35
+Figure 1 diagnostic (public labels), share of 2024 employment, 0-50%: ours 13.04 | printed 28.61
+Figure 1 diagnostic (public labels), share of 2024 employment, 50-90%: ours 38.41 | printed 15.45
+Figure 1 diagnostic (public labels), share of 2024 employment, 90-99%: ours 17.18 | printed 25.48
+Figure 1 diagnostic (public labels), share of 2024 employment, 100%: ours 1.66 | printed 1.11
+share of jobs exposed (T2 to T4) diagnostic (public labels): ours 57.25 | printed around 42 (TXT line 76; Figure 1 bins add to 42.04)
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 0%: ours 9.82 | printed 9.90
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 0-50%: ours 11.62 | printed 11.54
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 50-90%: ours 10.67 | printed 11.89
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 90-99%: ours 4.62 | printed 6.53
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 100%: ours 1.38 | printed -0.73
+Table 1 diagnostic, weights wage income 2021-24: groups equal to one decimal 19 of 22, largest gap 0.64
+Table 1 diagnostic, weights employment 2024: groups equal to one decimal 0 of 22, largest gap 3.24
+Table 1 diagnostic, weights unweighted: groups equal to one decimal 0 of 22, largest gap 7.08

@@ -1,0 +1,73 @@
+BLOCK E (exposure)
+exposed share of labor income, authors' file, wage income 2021-2024 (mixed, residuals drop): ours 40.21 | printed 40 (TXT line 242) | rounds to 40
+diagnostic, rebuilt from public labels: baseline 49.51 (printed 40), Eloundou scores 40.47 (printed 38, TXT line 419), expanded 53.20 (printed 48)
+diagnostic, ratios to the baseline: Eloundou 0.818 (printed 38/40 = 0.950), expanded 1.075 (printed 48/40 = 1.200)
+consistency, employment-weighted mean of the authors' file, 2024: ours 36.13 | implied by Figure 1 shares x (70, 95, 100): 36.13
+Figure 1 diagnostic (public labels), share of 2024 employment, 0%: ours 29.71 | printed 29.35
+Figure 1 diagnostic (public labels), share of 2024 employment, 0-50%: ours 13.04 | printed 28.61
+Figure 1 diagnostic (public labels), share of 2024 employment, 50-90%: ours 38.41 | printed 15.45
+Figure 1 diagnostic (public labels), share of 2024 employment, 90-99%: ours 17.18 | printed 25.48
+Figure 1 diagnostic (public labels), share of 2024 employment, 100%: ours 1.66 | printed 1.11
+share of jobs exposed (T2 to T4) diagnostic (public labels): ours 57.25 | printed around 42 (TXT line 76; Figure 1 bins add to 42.04)
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 0%: ours 9.82 | printed 9.90
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 0-50%: ours 11.62 | printed 11.54
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 50-90%: ours 10.67 | printed 11.89
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 90-99%: ours 4.62 | printed 6.53
+Figure 4 diagnostic (public labels), employment change 2021 to 2024, 100%: ours 1.38 | printed -0.73
+Table 1 diagnostic, weights wage income 2021-24: groups equal to one decimal 19 of 22, largest gap 0.64
+Table 1 diagnostic, weights employment 2024: groups equal to one decimal 0 of 22, largest gap 3.24
+Table 1 diagnostic, weights unweighted: groups equal to one decimal 0 of 22, largest gap 7.08
+
+BLOCK E, rebuild of the authors' file from the public task labels (diagnostic; 784 values in the authors' file)
+variant all_pool                           codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant all_onet                           codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant typed_pool                         codes 739  equal to 0.01:  48  within 0.5:  65  median abs gap 8.46
+variant typed_onet                         codes 739  equal to 0.01:  48  within 0.5:  65  median abs gap 8.50
+variant O*NET 24_3 tasks, unlabelled drop  codes 638  equal to 0.01:  43  within 0.5:  64  median abs gap 7.93
+variant O*NET 24_3 tasks, unlabelled zero  codes 671  equal to 0.01:  44  within 0.5:  66  median abs gap 8.18
+variant O*NET 26_3 tasks, unlabelled drop  codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant O*NET 26_3 tasks, unlabelled zero  codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant O*NET 24.3 IM weights              codes 637  equal to 0.01:  32  within 0.5:  65  median abs gap 8.09
+variant O*NET 24.3 RT weights              codes 637  equal to 0.01:  31  within 0.5:  55  median abs gap 8.43
+best variant: 49 of 784 values equal to 0.01; the public labels do not reproduce the authors' file (rebuild kept as a diagnostic)
+
+BLOCK E, OEWS state sums against national files (the cost of using the state sum for 2023)
+OEWS 2021, state sum against national: employment 139,714,920 against 140,885,570 (-0.83 percent); wage income 8.0709 against 8.2080 trillion (-1.67 percent)
+OEWS 2022, state sum against national: employment 146,760,710 against 147,884,760 (-0.76 percent); wage income 8.9683 against 9.1538 trillion (-2.03 percent)
+OEWS 2024, state sum against national: employment 153,056,020 against 154,186,300 (-0.73 percent); wage income 10.2942 against 10.4732 trillion (-1.71 percent)
+
+SANITY (arithmetic on printed values only, not the chain): compounding the printed Figure 5 series gives 1.553 by 2035, 2.947 by 2055, 3.146 by 2060 (the series ends in 2060)
+
+MAIN OUTPUT, frozen run (choices.tsv hash at freeze deaff224...), match rule: 2035 and 2075 within 4 percent of the printed value in levels or rounding to the printed digits; 2055 within 4 percent of 3 or of 2.947
+level effect by 2035: ours 1.394 | printed 1.5 | -7.1 percent | MISS
+level effect by 2055: ours 3.815 | printed 3.0 | +27.2 percent; against 2.947 from Figure 5: +29.4 percent | MISS
+level effect by 2075: ours 4.702 | printed 3.7 | +27.1 percent | MISS
+verdict: MISS (0 of 3 horizons within the rule)
+
+DIAGNOSTIC, the yearly path against Figure 5 (not the verdict)
+peak contribution: ours 0.183 pp in 2045 | printed 0.2 pp in 2032 (TXT line 64), Figure 5 maximum 0.196 in 2032
+contribution 2025: ours 0.0911 | Figure 5 0.0108
+contribution 2027: ours 0.1178 | Figure 5 0.0908
+contribution 2030: ours 0.1271 | Figure 5 0.1794
+contribution 2032: ours 0.1341 | Figure 5 0.1961
+contribution 2035: ours 0.1451 | Figure 5 0.1745
+contribution 2040: ours 0.1638 | Figure 5 0.0917
+contribution 2045: ours 0.1825 | Figure 5 0.0480
+contribution 2050: ours 0.0706 | Figure 5 0.0444
+contribution 2055: ours 0.0665 | Figure 5 0.0410
+contribution 2060: ours 0.0400 | Figure 5 0.0385
+
+DIAGNOSTIC, one choice changed at a time (out/diagnostics.csv): levels by 2035, 2055, 2075
+frozen run (the verdict): 1.394, 3.815, 4.702
+no lasting boost (T11): 1.141, 2.831, 2.884
+cost savings reach 40 percent in 2055 (T8): 1.276, 3.815, 4.702
+cost savings reach 40 percent in 2035 (T8): 1.749, 3.815, 4.702
+impacted share reaches 15 percent in 2035 (T7): 1.763, 3.815, 4.702
+labor share 0.576, unadjusted (T9): 1.482, 4.037, 4.930
+exposed share 40 as printed (T5): 1.388, 3.800, 4.686
+adoption fitted in levels, not logit (T1): 1.436, 3.776, 4.657
+adoption curve through the generative AI 2024 point (T2): 1.449, 3.801, 4.678
+adoption gains since 2022 counted from 2025 (T12): 1.781, 4.211, 5.102
+levels summed, not compounded (T13): 1.385, 3.746, 4.597
+expanded exposure, 48 as printed (Table A1; printed 4.4 by 2075): 1.617, 4.377, 5.280
+expanded against baseline by 2075: ours 5.280 / 4.702 = 1.123 | printed 4.4 / 3.7 = 1.189

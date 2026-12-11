@@ -1,0 +1,10 @@
+passed  every input matches its sha256 in inputs/SOURCES.tsv
+passed  out/choices.tsv has the recorded hash
+passed  a second run of the chain gives the same three levels (to 1e-9)
+passed  exposed share of labor income rounds to the printed 40
+passed  Table 1 with wage-income weights: at least 19 of 22 groups equal to one decimal
+passed  employment-weighted mean of the authors' file equals the mean implied by Figure 1 (to 0.01)
+passed  adoption rate rises, equals 1 at year 35 and after
+passed  adoption fit is identical on a second call (closed form)
+passed  flat ramps, no boost, summed: level 2075 equals E x 0.23 x 0.25 x 0.535 x (A(2075) - A(2024)) to 1e-9
+passed  compounding the printed Figure 5 gives 1.553 (2035) and 2.947 (2055) to three decimals

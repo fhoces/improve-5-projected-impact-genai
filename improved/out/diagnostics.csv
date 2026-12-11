@@ -1,0 +1,13 @@
+variant,level_2035,level_2055,level_2075,peak_pp,peak_year,contribution_2025_pp
+frozen run (the verdict),1.394,3.815,4.702,0.183,2045,0.0911
+no lasting boost (T11),1.141,2.831,2.884,0.147,2045,0.0763
+cost savings reach 40 percent in 2055 (T8),1.276,3.815,4.702,0.153,2045,0.0911
+cost savings reach 40 percent in 2035 (T8),1.749,3.815,4.702,0.197,2035,0.0911
+impacted share reaches 15 percent in 2035 (T7),1.763,3.815,4.702,0.199,2035,0.0911
+"labor share 0.576, unadjusted (T9)",1.482,4.037,4.93,0.194,2045,0.097
+exposed share 40 as printed (T5),1.388,3.8,4.686,0.182,2045,0.0907
+"adoption fitted in levels, not logit (T1)",1.436,3.776,4.657,0.178,2045,0.1069
+adoption curve through the generative AI 2024 point (T2),1.449,3.801,4.678,0.179,2045,0.0983
+adoption gains since 2022 counted from 2025 (T12),1.781,4.211,5.102,0.473,2025,0.4735
+"levels summed, not compounded (T13)",1.385,3.746,4.597,0.183,2045,0.0911
+"expanded exposure, 48 as printed (Table A1; printed 4.4 by 2075)",1.617,4.377,5.28,0.211,2045,0.1059

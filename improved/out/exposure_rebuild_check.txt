@@ -1,0 +1,11 @@
+variant all_pool                           codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant all_onet                           codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant typed_pool                         codes 739  equal to 0.01:  48  within 0.5:  65  median abs gap 8.46
+variant typed_onet                         codes 739  equal to 0.01:  48  within 0.5:  65  median abs gap 8.50
+variant O*NET 24_3 tasks, unlabelled drop  codes 638  equal to 0.01:  43  within 0.5:  64  median abs gap 7.93
+variant O*NET 24_3 tasks, unlabelled zero  codes 671  equal to 0.01:  44  within 0.5:  66  median abs gap 8.18
+variant O*NET 26_3 tasks, unlabelled drop  codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant O*NET 26_3 tasks, unlabelled zero  codes 772  equal to 0.01:  49  within 0.5:  66  median abs gap 8.78
+variant O*NET 24.3 IM weights              codes 637  equal to 0.01:  32  within 0.5:  65  median abs gap 8.09
+variant O*NET 24.3 RT weights              codes 637  equal to 0.01:  31  within 0.5:  55  median abs gap 8.43
+best variant: 49 of 784 values equal to 0.01; the public labels do not reproduce the authors' file (rebuild kept as a diagnostic)
