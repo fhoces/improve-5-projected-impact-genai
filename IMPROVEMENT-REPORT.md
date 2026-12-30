@@ -5,8 +5,8 @@
 | Study | The Projected Impact of Generative AI on Future Productivity Growth |
 | Authors | Penn Wharton Budget Model, 2025 |
 | Version used | Web page of 8 September 2025 and its supplementary data file |
-| Census score before | 4 of 7: code not published (one processed input published) |
-| Census score after | 5 of 7: the whole chain runs and does not match; marks "our code", "the authors' exposure file and public BLS data", "inputs as printed", "labor share from Acemoglu", "unstated paths chosen by us" |
+| Census score before | 3 of 6: code not published (one processed input published) |
+| Census score after | 4 of 6: the whole chain runs and does not match; marks "our code", "the authors' exposure file and public BLS data", "inputs as printed", "labor share from Acemoglu", "unstated paths chosen by us" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 6.36 dollars at list prices (search, plan, code and checks) |
@@ -16,7 +16,7 @@ The page projects that generative AI raises the level of total factor productivi
 nearly 3 by 2055 and 3.7 by 2075. The authors published the exposure of 784 occupations and no code. This repository
 runs the whole chain from that file, BLS wage data and the values the page prints. The exposure step matches: 40.2
 percent of labor income exposed against the printed 40. The projection does not: 1.39 by 2035, 3.82 by 2055 and 4.70
-by 2075. The study moves from 4 to 5 of 7.
+by 2075. The study moves from 3 to 4 of 6.
 
 ## 2. What the authors published
 The exposure file and the page. See `original/README.md`.
